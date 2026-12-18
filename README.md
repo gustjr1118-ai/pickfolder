@@ -1,10 +1,10 @@
-# 픽폴더 ♥ (`@pickfolder`) — 무료 캐릭터 배경화면 링크 허브
+# 픽폴더 ♥ (`@pickfolder_`) — 무료 캐릭터 배경화면 링크 허브
 
 `@lovefolder.kr` 스타일의 **무료 배경화면 + TeraBox 제휴 다운로드 링크 허브** 정적 사이트입니다.
 빌드 도구 없이 `HTML + CSS + Vanilla JS`만으로 동작하며, 브랜드·안내문은 `data/site.json`,
 배경화면 카드 목록은 `data/wallpapers.json` **한 파일씩**에서 관리합니다.
 
-- 브랜드/핸들: **`픽폴더 ♥` / `@pickfolder`** (임시 이름 — `data/site.json`의 `brand`만 고치면 사이트 전체에 반영)
+- 브랜드/핸들: **`픽폴더 ♥` / `@pickfolder_`** (임시 이름 — `data/site.json`의 `brand`만 고치면 사이트 전체에 반영)
 - 톤: 파스텔 핑크 폴더 · 크레파스 낙서 감성 (Pretendard 900 헤드라인)
 - 카드 그리드: 모바일 2열 / 데스크톱 3열 · 실시간 검색 · 카테고리 칩 · 정렬 · 상세 시트
 - TeraBox 링크 연결 전에는 버튼을 누르면 `TeraBox 링크 준비 중 (곧 오픈!)` 토스트가 뜹니다.
@@ -48,7 +48,7 @@ pickfolder/
 ## 2. 브랜드·문구 바꾸기 — `data/site.json` 한 곳
 
 ```json
-"brand": { "name": "픽폴더 ♥", "handle": "@pickfolder" }
+"brand": { "name": "픽폴더 ♥", "handle": "@pickfolder_" }
 ```
 
 - `brand.name` / `brand.handle` → 헤더·탭 제목
