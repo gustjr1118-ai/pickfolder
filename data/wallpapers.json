@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "cards": [
     {
       "id": "vol1-doodle",
@@ -12,9 +12,9 @@
       "tags": ["캐릭터", "응원·직장인", "부적"],
       "keywords": ["낙서", "크레파스", "색연필", "토끼", "곰돌이", "곰", "뚱냥이", "고양이", "냥이", "패턴", "친구들", "일그만할래", "퇴사", "직장인", "부적", "행운", "무료"],
       "badge": "NEW",
-      "status": "pending",
+      "status": "published",
       "pendingMessage": "TeraBox 링크 준비 중 (곧 오픈!)",
-      "teraboxUrl": "",
+      "teraboxUrl": "https://1024terabox.com/s/1__i_D0yVJ6-Koq9Lfo9eSw",
       "cta": "낙서 배경 받기 ♡",
       "cover": "assets/thumbs/vol1-cover.webp",
       "coverFull": "assets/thumbs/vol1-cover.png",
