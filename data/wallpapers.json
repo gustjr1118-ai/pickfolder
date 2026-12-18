@@ -1,0 +1,96 @@
+{
+  "updated": "2026-12-18",
+  "cards": [
+    {
+      "id": "vol1-doodle",
+      "order": 1,
+      "date": "2026-12-18",
+      "vol": "VOL.1",
+      "title": "삐뚤빼뚤 낙서 배경화면 4종",
+      "subtitle": "일 그만할래! · 토끼 · 곰돌이 · 뚱냥이 · 친구들 패턴",
+      "category": "캐릭터",
+      "tags": ["캐릭터", "응원·직장인", "부적"],
+      "keywords": ["낙서", "크레파스", "색연필", "토끼", "곰돌이", "곰", "뚱냥이", "고양이", "냥이", "패턴", "친구들", "일그만할래", "퇴사", "직장인", "부적", "행운", "무료"],
+      "badge": "NEW",
+      "status": "pending",
+      "pendingMessage": "TeraBox 링크 준비 중 (곧 오픈!)",
+      "teraboxUrl": "",
+      "cta": "낙서 배경 받기 ♡",
+      "cover": "assets/thumbs/vol1-cover.webp",
+      "coverFull": "assets/thumbs/vol1-cover.png",
+      "count": "4종",
+      "items": [
+        {
+          "name": "일 그만할래! 토끼",
+          "desc": "불타는 사무실 책상 위에서 드러누워 쉬는 토끼",
+          "file": "assets/wallpapers/vol1/vol1_1_rabbit_quit.png",
+          "web": "assets/wallpapers/vol1/web/vol1_1_rabbit_quit.webp",
+          "thumb": "assets/wallpapers/vol1/thumbs/vol1_1_rabbit_quit.webp"
+        },
+        {
+          "name": "멍 때리는 곰돌이",
+          "desc": "따뜻한 아메리카노를 들고 멍 때리는 곰돌이",
+          "file": "assets/wallpapers/vol1/vol1_2_bear_coffee.png",
+          "web": "assets/wallpapers/vol1/web/vol1_2_bear_coffee.webp",
+          "thumb": "assets/wallpapers/vol1/thumbs/vol1_2_bear_coffee.webp"
+        },
+        {
+          "name": "복 들어오는 뚱냥이",
+          "desc": "선글라스 쓰고 브이 포즈한 뚱냥이",
+          "file": "assets/wallpapers/vol1/vol1_3_cat_luck.png",
+          "web": "assets/wallpapers/vol1/web/vol1_3_cat_luck.webp",
+          "thumb": "assets/wallpapers/vol1/thumbs/vol1_3_cat_luck.webp"
+        },
+        {
+          "name": "친구들 패턴",
+          "desc": "파스텔 하늘색 배경에 모인 곰·토끼·고양이 패턴",
+          "file": "assets/wallpapers/vol1/vol1_4_friends_pattern.png",
+          "web": "assets/wallpapers/vol1/web/vol1_4_friends_pattern.webp",
+          "thumb": "assets/wallpapers/vol1/thumbs/vol1_4_friends_pattern.webp"
+        }
+      ]
+    },
+    {
+      "id": "soon-office-friend",
+      "order": 2,
+      "date": "2026-12-21",
+      "title": "출근길 응원 배경화면",
+      "subtitle": "일단 오늘도 해내는 너에게 ♡",
+      "category": "응원·직장인",
+      "tags": ["응원·직장인", "캐릭터"],
+      "keywords": ["응원", "출근", "직장인", "월요일", "커피"],
+      "status": "soon",
+      "theme": "peach",
+      "emoji": "☕",
+      "cta": "곧 공개 ♡"
+    },
+    {
+      "id": "soon-cat-luck",
+      "order": 3,
+      "date": "2026-12-23",
+      "title": "뚱냥이 행운 부적 배경화면",
+      "subtitle": "복 많이 받으세요 · 뚱냥이의 부적",
+      "category": "부적",
+      "tags": ["부적", "캐릭터"],
+      "keywords": ["부적", "행운", "복", "뚱냥이", "고양이", "금전운"],
+      "status": "soon",
+      "theme": "lilac",
+      "emoji": "🍀",
+      "cta": "곧 공개 ♡"
+    },
+    {
+      "id": "soon-friends-pattern",
+      "order": 4,
+      "date": "2026-12-25",
+      "title": "겨울 친구들 패턴",
+      "subtitle": "포근한 겨울 친구들이 옹기종기",
+      "category": "캐릭터",
+      "tags": ["캐릭터"],
+      "keywords": ["패턴", "친구들", "겨울", "토끼", "곰", "고양이"],
+      "status": "soon",
+      "theme": "sky",
+      "emoji": "❄️",
+      "cta": "곧 공개 ♡"
+    }
+  ]
+}
