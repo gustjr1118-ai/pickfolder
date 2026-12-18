@@ -42,7 +42,8 @@
       meta('meta[name="description"]', "content", site.page.description);
       meta('meta[property="og:title"]', "content", site.page.title);
       meta('meta[property="og:description"]', "content", site.page.description);
-      meta('meta[property="og:image"]', "content", site.page.ogImage);
+      meta('meta[property="og:image"]', "content", site.page.ogImage ? new URL(site.page.ogImage, location.href).href : "");
+      meta('meta[name="twitter:image"]', "content", site.page.ogImage ? new URL(site.page.ogImage, location.href).href : "");
     }
     var sn = $("#siteName"), sh = $("#siteHandle");
     if (sn && brand.name) {

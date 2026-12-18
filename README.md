@@ -119,10 +119,12 @@ LD_LIBRARY_PATH=/workspace/.libs/usr/lib/x86_64-linux-gnu python3 tools/qa.py --
 
 ## 5. 배포
 
-### GitHub Pages (활성화됨)
+### GitHub Pages (현재 운영 · 활성화됨)
 - 저장소: `https://github.com/gustjr1118-ai/pickfolder`
-- 라이브: `https://gustjr1118-ai.github.io/pickfolder/`
-- Settings → Pages 가 `main / (root)` 로 설정되어 있으면 `git push` 만으로 반영됩니다.
+- 라이브: `https://gustjr1118-ai.github.io/pickfolder/` (2026-12-18 `built` 확인)
+- Settings → Pages 가 `main / (root)` 로 설정되어 있어 `git push` 만으로 1분 내 반영됩니다.
+- ※ Pickle GitHub 앱에는 Pages 권한이 없어 `gh api ... /pages` 는 403 (`Resource not accessible by integration`)입니다. Pages 설정은 저장소 Settings 화면에서 한 번 켜 두면 끝입니다.
+- 검수: `LD_LIBRARY_PATH=/workspace/.libs/usr/lib/x86_64-linux-gnu python3 tools/qa.py --url https://gustjr1118-ai.github.io/pickfolder/ --tag live`
 
 ### Cloudflare Pages (`.pages.dev`) 연결 — 둘 중 하나
 1. **Git 연결 (권장 · 자동 배포)**
